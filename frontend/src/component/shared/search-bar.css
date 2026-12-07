@@ -33,7 +33,7 @@ color: #ee6e6e;
 }
 
 .search_icon i{
-
+    
     font-size: 1.6rem;
     padding:  0.5rem;
     background: var(--secondary-color);
@@ -72,6 +72,6 @@ color: #ee6e6e;
 
 .form__group h6 {
     font-size: 1rem
-
+    
 }
 }

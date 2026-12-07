@@ -1,7 +1,10 @@
 import {
   faBed,
   faCalendarDays,
+  faCar,
   faPerson,
+  faPlane,
+  faTaxi,
 } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import "./service-header.css";
@@ -52,19 +55,20 @@ const ServiceHeader = ({ type }) => {
         }
       >
         <div className="headerList">
-
+          
+          
         </div>
         {type !== "list" && (
           <>
-            <div className="hero__content">
-              <div className="hero__subtitle d-flex align-item-center">
-
-              </div>
-              <h1>Find your next stay  {" "}
-                <span className="highlight">Search</span>
-              </h1>
-            </div>
-
+             <div className="hero__content">
+                <div className="hero__subtitle d-flex align-item-center">
+                 
+                </div>
+                <h1>Find your next stay  {" "}
+                  <span className="highlight">Search</span>
+                </h1>
+                </div>
+           
             <div className="headerSearch">
               <div className="headerSearchItem">
                 <FontAwesomeIcon icon={faBed} className="headerIcon" />
@@ -81,9 +85,9 @@ const ServiceHeader = ({ type }) => {
                   onClick={() => setOpenDate(!openDate)}
                   className="headerSearchText"
                 >{`${format(date[0].startDate, "MM/dd/yyyy")} to ${format(
-                    date[0].endDate,
-                    "MM/dd/yyyy"
-                  )}`}</span>
+                  date[0].endDate,
+                  "MM/dd/yyyy"
+                )}`}</span>
                 {openDate && (
                   <DateRange
                     editableDateInputs={true}

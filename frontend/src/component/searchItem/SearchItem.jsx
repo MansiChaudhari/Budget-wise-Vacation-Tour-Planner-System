@@ -8,7 +8,7 @@ const SearchItem = () => {
         alt=""
         className="siImg"
       />
-
+      
       <div className="siDesc">
         <h1 className="siTitle">ITC Grand Central, A Luxury Collection Hotel, Mumbai</h1>
         <span className="siDistance">500m from center</span>

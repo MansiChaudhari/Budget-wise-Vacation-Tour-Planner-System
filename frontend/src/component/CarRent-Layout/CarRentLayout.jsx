@@ -10,7 +10,7 @@ const CarRentLayout = () => {
       <div>
         <Routers />
       </div>
-
+    
     </Fragment>
   );
 };

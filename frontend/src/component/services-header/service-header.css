@@ -6,6 +6,7 @@
   position: relative;
 }
 
+
 .headerContainer {
   width: 100%;
   max-width: 1024px;
@@ -28,9 +29,9 @@
   gap: 10px;
 }
 .headerListItem >:link {
-  text-decoration: none;
+  text-decoration: none; 
   color: white;
-
+ 
 }
 
 .headerListItem.active {

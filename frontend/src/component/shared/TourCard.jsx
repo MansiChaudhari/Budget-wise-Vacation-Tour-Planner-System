@@ -1,8 +1,10 @@
 
+
 import React from 'react';
 import { Card, CardBody } from 'reactstrap';
 import { Link } from 'react-router-dom';
 import calculateAvgRating from '../../units/avgRating';
+
 
 import "./tour-card.css";
 
@@ -33,6 +35,7 @@ const TourCard = ({ tour }) => {
                   <span>({reviews.length})</span>
                 )}
 
+
             </span>
           </div>
 
@@ -45,12 +48,14 @@ const TourCard = ({ tour }) => {
             <h5>
               ₹{price}/- <span>per person</span>
             </h5>
-            <button className='btn booking__btn '>
+              <button className='btn booking__btn '>
               <Link to={`/tour/${_id}`}>Book Now</Link>
             </button>
           </div>
         </CardBody>
       </Card>
+
+
 
     </div>
 

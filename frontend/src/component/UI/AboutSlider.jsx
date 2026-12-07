@@ -2,6 +2,8 @@ import React from "react";
 
 import Slider from "react-slick";
 import { Container, Row, Col } from 'reactstrap'
+import { Link } from "react-router-dom"
+
 
 import Img01 from '../../assets/images/hero.img01.jpg'
 import Img02 from '../../assets/images/fort1.jpg'
@@ -9,6 +11,9 @@ import Img03 from '../../assets/images/raj1.jpg'
 import Img04 from '../../assets/images/peacock1.jpg'
 import Img05 from '../../assets/images/goa.jpg'
 import Img06 from '../../assets/images/puja.jpg'
+
+
+
 
 const AboutSlider = () => {
   const settings = {
@@ -24,7 +29,7 @@ const AboutSlider = () => {
   return (
     <Slider {...settings} className="hero_slider">
       <div className="slider_item ">
-        <Container>
+      <Container>
           <Row>
             <Col lg='6'>
               <div className="hero__content">
@@ -55,7 +60,7 @@ const AboutSlider = () => {
       </div>
 
       <div className="slider_item ">
-        <Container>
+      <Container>
           <Row>
             <Col lg='6'>
               <div className="hero__content">
@@ -86,7 +91,7 @@ const AboutSlider = () => {
       </div>
 
       <div className="slider_item ">
-        <Container>
+      <Container>
           <Row>
             <Col lg='6'>
               <div className="hero__content">
@@ -117,7 +122,7 @@ const AboutSlider = () => {
       </div>
 
       <div className="slider_item ">
-
+      
         <Container>
           <Row>
             <Col lg='6'>
@@ -145,13 +150,14 @@ const AboutSlider = () => {
               </div>
             </Col>
 
+
           </Row>
         </Container>
-      </div>
+      </div> 
 
       <div className="slider_item ">
-
-        <Container>
+      
+      <Container>
           <Row>
             <Col lg='6'>
               <div className="hero__content">
@@ -179,11 +185,11 @@ const AboutSlider = () => {
             </Col>
           </Row>
         </Container>
-      </div>
+    </div>
 
-      <div className="slider_item ">
-
-        <Container>
+    <div className="slider_item ">
+      
+    <Container>
           <Row>
             <Col lg='6'>
               <div className="hero__content">
@@ -211,7 +217,7 @@ const AboutSlider = () => {
             </Col>
           </Row>
         </Container>
-      </div>
+    </div>
 
     </Slider>
   );

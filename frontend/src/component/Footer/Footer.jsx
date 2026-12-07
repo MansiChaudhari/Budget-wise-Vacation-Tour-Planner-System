@@ -6,6 +6,7 @@ import { Container, Row, Col, ListGroupItem, ListGroup } from 'reactstrap'
 import { Link } from 'react-router-dom'
 import logo from '../../assets/images/logo.png'
 
+
 const quik__links = [
   {
     path: '/home',
@@ -36,6 +37,7 @@ const quik__links2 = [
   },
 ];
 
+
 const Footer = () => {
 
   const year = new Date().getFullYear
@@ -49,11 +51,13 @@ const Footer = () => {
               <p>We believe in a travelling experience by providing our tour plan that suits your the best!</p>
 
               <div className="social__link d-flex align-item-center gap-4">
+             
 
                 <span >
                   <Link to='#'><i class="ri-github-fill"></i></Link>
                 </span>
 
+                
               </div>
             </div>
           </Col>
@@ -83,29 +87,29 @@ const Footer = () => {
             <h5 className='footer__link-title'>Contact</h5>
 
             <ListGroup className='footer__quik-links'>
-              <ListGroupItem className='ps-0 border-0 d-flex align-item-center gap-3'>
+                <ListGroupItem  className='ps-0 border-0 d-flex align-item-center gap-3'>
                 <h6 className='mb-0 d-flex align-item-center gap-2'>
                   <span><i class="ri-map-pin-line"></i></span>
                   Address:
                 </h6>
                 <p> Dhule, Maharashtra</p>
-              </ListGroupItem>
+                </ListGroupItem>
 
-              <ListGroupItem className='ps-0 border-0 d-flex align-item-center gap-3'>
+                <ListGroupItem  className='ps-0 border-0 d-flex align-item-center gap-3'>
                 <h6 className='mb-0 d-flex align-item-center gap-2'>
                   <span><i class="ri-mail-line"></i></span>
                   Email:
                 </h6>
                 <p>patilharshal2122@gmail.com</p>
-              </ListGroupItem>
+                </ListGroupItem>
 
-              <ListGroupItem className='ps-0 border-0 d-flex align-item-center gap-3'>
+                <ListGroupItem  className='ps-0 border-0 d-flex align-item-center gap-3'>
                 <h6 className='mb-0 d-flex align-item-center gap-2'>
                   <span><i class="ri-phone-fill"></i></span>
                   Phone:
                 </h6>
                 <p>+91 92841177322</p>
-              </ListGroupItem>
+                </ListGroupItem>
             </ListGroup>
           </Col>
           <Col lg='12' className='text-center  pt-5'>

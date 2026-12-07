@@ -1,4 +1,5 @@
 
+
 import galleryImg01 from '../../assets/images/gallery-01.jpg'
 import galleryImg02 from '../../assets/images/gallery-02.jpg'
 import galleryImg03 from '../../assets/images/gallery-03.jpg'
@@ -11,17 +12,17 @@ import galleryImg09 from '../../assets/images/gallery-09.jpg'
 import galleryImg10 from '../../assets/images/gallery-10.jpg'
 
 const galleryImages = [
-  galleryImg01,
-  galleryImg02,
-  galleryImg03,
-  galleryImg04,
-  galleryImg05,
-  galleryImg06,
-  galleryImg07,
-  galleryImg08,
-  galleryImg09,
-  galleryImg10,
-
+    galleryImg01,
+    galleryImg02,
+    galleryImg03,
+    galleryImg04,
+    galleryImg05,
+    galleryImg06,
+    galleryImg07,
+    galleryImg08,
+    galleryImg09,
+    galleryImg10,
+  
 ]
 
 export default galleryImages

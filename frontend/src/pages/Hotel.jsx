@@ -8,6 +8,7 @@ import {
   faLocationDot,
 } from "@fortawesome/free-solid-svg-icons";
 import { useState } from "react";
+import ServiceHeader from "../component/services-header/ServiceHeader";
 
 const Hotel = () => {
   const [slideNumber, setSlideNumber] = useState(0);

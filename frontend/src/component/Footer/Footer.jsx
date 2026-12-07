@@ -38,7 +38,7 @@ const quik__links2 = [
 
 const Footer = () => {
 
-  const year = new Date().getFullYear
+  const year = new Date().getFullYear()
   return (
     <footer className='footer'>
       <Container>
@@ -88,7 +88,7 @@ const Footer = () => {
                   <span><i class="ri-map-pin-line"></i></span>
                   Address:
                 </h6>
-                <p> Dhule, Maharashtra</p>
+                <p>123 Sample Road, Pune, Maharashtra, India</p>
               </ListGroupItem>
 
               <ListGroupItem className='ps-0 border-0 d-flex align-item-center gap-3'>
@@ -96,7 +96,7 @@ const Footer = () => {
                   <span><i class="ri-mail-line"></i></span>
                   Email:
                 </h6>
-                <p>patilharshal2122@gmail.com</p>
+                <p>hello@wanderwise.example</p>
               </ListGroupItem>
 
               <ListGroupItem className='ps-0 border-0 d-flex align-item-center gap-3'>
@@ -104,12 +104,12 @@ const Footer = () => {
                   <span><i class="ri-phone-fill"></i></span>
                   Phone:
                 </h6>
-                <p>+91 92841177322</p>
+                <p>+91 00000 00000</p>
               </ListGroupItem>
             </ListGroup>
           </Col>
           <Col lg='12' className='text-center  pt-5'>
-            <p className='copyright'>Copyright {year}, design and develop by Harshal Patil. All rights reserved.</p>
+            <p className='copyright'>Copyright {year}, WanderWise Travel Co. All rights reserved.</p>
           </Col>
         </Row>
       </Container>

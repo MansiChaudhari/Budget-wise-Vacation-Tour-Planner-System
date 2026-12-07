@@ -1,7 +1,7 @@
 import React, { useRef } from "react";
 
-import { Container, Row, Col } from "reactstrap";
-import { Link, NavLink } from "react-router-dom";
+import { Container } from "reactstrap";
+import { NavLink } from "react-router-dom";
 import "../../styles/car-rent-header.css";
 
 const navLinks = [
@@ -26,7 +26,7 @@ const navLinks = [
     path: "/CarRentAbout",
     display: "Help",
   },
- 
+
 ];
 
 const CarRentHeader = () => {
@@ -37,7 +37,6 @@ const CarRentHeader = () => {
   return (
     <header className="header1">
       {/* ============ header top ============ */}
-     
 
       {/* ========== main navigation =========== */}
 

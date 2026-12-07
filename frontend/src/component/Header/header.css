@@ -13,7 +13,7 @@
 }
 
 .nav__item a {
-    text-decoration: none; 
+    text-decoration: none;
     color:var(--heading-color) ;
     font-size: 1.1rem;
 }
@@ -44,14 +44,12 @@
     z-index: 999;
 }
 
-
     /*  responsive  */
- 
+
     @media only screen and (max-width:992px) {
         .logo img {
             width: 40%;
         }
-  
 
     .navigation{
         width: 100%;
@@ -73,7 +71,7 @@
         background: #fff;
         flex-direction: column;
         line-height: 0.5rem;
-        justify-content: center;  
+        justify-content: center;
         z-index: 9999;
     }
 

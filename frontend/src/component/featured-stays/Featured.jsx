@@ -14,7 +14,7 @@ const Featured = () => {
           <h5>123 properties</h5>
         </div>
       </div>
-      
+
       <div className="featuredItem">
         <img
           src="https://images.hindustantimes.com/img/2021/09/20/1600x900/75dbc9f2-1a08-11ec-8372-9724726ad21c_1632138665200.jpg"

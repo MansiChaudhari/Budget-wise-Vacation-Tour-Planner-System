@@ -5,7 +5,7 @@ import React from 'react'
 
 const Subtitle = ({Subtitle}) => {
   return (
-    <h3 className='section__subtitle'>{Subtitle}</h3>
+    <h3 className='section_subtitle'>{Subtitle}</h3>
   )
 }
 

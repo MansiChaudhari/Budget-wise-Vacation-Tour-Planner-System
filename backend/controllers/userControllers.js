@@ -16,7 +16,7 @@ export const createUser = async (req, res) => {
         })
     } catch (err) {
         res.status(500).json({
-            success: true,
+            success: false,
             message: 'Failed to create.Try again'
         });
     }

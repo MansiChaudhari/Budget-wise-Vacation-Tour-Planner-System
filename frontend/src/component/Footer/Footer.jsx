@@ -24,8 +24,8 @@ const quik__links = [
 
 const quik__links2 = [
   {
-    path: '/gallery',
-    display: 'Gallery',
+    path: "/contact",
+    display: "Contact",
   },
   {
     path: '/login',
@@ -51,21 +51,13 @@ const Footer = () => {
               <p>We believe in a travelling experience by providing our tour plan that suits your the best!</p>
 
               <div className="social__link d-flex align-item-center gap-4">
-                <span>
-                  <Link to='#'><i class="ri-youtube-line"></i></Link>
-                </span>
+             
 
-                <span>
+                <span >
                   <Link to='#'><i class="ri-github-fill"></i></Link>
                 </span>
 
-                <span>
-                  <Link to='#'><i class="ri-facebook-circle-line"></i></Link>
-                </span>
-
-                <span>
-                  <Link to='#'><i class="ri-instagram-line"></i></Link>
-                </span>
+                
               </div>
             </div>
           </Col>

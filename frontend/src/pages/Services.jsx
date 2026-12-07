@@ -1,34 +1,29 @@
 
-
-import React, { useState, useEffect } from 'react'
-import CommonSection from '../component/shared/CommonSection'
-
-import "../styles/services.css"
-import ServiceList from '../assets/services/ServiceList'
-import Newsletter from '../component/shared/Newsletter'
 import { Container, Row, Col } from 'reactstrap'
-
-
-
+import "../styles/services.css"
+import CarRentals from './CarRentals'
 
 const Services = () => {
+  window.scrollTo(0,0)
 
   return (
-    <>
-      <CommonSection title={"Services"} />
-      <section>
-        <Container>
+   
+<div>
+      <section className="p-0 hero__slider-section">
+         <Container>
           <Row>
             <Col>
             </Col>
-           <ServiceList />
           </Row>
         </Container>
+      <CarRentals/>
+    
       </section>
-      <Newsletter />
-    </>
-  )
-}
 
+    
+    </div>
+    
+  );
+};
 
 export default Services

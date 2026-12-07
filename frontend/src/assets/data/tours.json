@@ -128,5 +128,59 @@
     
     "photo": "/tour-images/kalsubai-trek.jpg",
     "featured": true
-  }
+  },
+  //
+
+  {
+    "title": "Rishikesh Yoga Retreat",
+    "city": "Rishikesh",
+    "address": "Rishikesh, Uttarakhand",
+    "distance": 0,
+    "price": 8000,
+    "maxGroupSize": 12,
+    "desc": "Immerse yourself in a rejuvenating yoga retreat in the spiritual town of Rishikesh. Experience daily yoga and meditation sessions, enjoy the serene surroundings, and connect with your inner self.",
+    "reviews": [],
+    
+    "photo": "/tour-images/tour-img10.jpg",
+    "featured": true
+    },
+    {
+    "title": "Munnar Tea Plantation Tour",
+    "city": "Munnar",
+    "address": "Munnar, Kerala",
+    "distance": 0,
+    "price": 9000,
+    "maxGroupSize": 8,
+    "desc": "Discover the lush tea plantations of Munnar, Kerala. Learn about the tea-making process, witness beautiful landscapes, and indulge in aromatic tea tastings.",
+    "reviews": [],
+    
+    "photo": "/tour-images/tour-img11.jpg",
+    "featured": true
+    },
+    {
+    "title": "Varanasi Spiritual Journey",
+    "city": "Varanasi",
+    "address": "Varanasi, Uttar Pradesh",
+    "distance": 0,
+    "price": 5000,
+    "maxGroupSize": 10,
+    "desc": "Embark on a spiritual journey in Varanasi, one of the oldest and holiest cities in the world. Witness mesmerizing Ganga Aarti ceremonies, explore ancient temples, and experience the spiritual rituals of the city.",
+    "reviews": [],
+    
+    "photo": "/tour-images/tour-img12.jpg",
+    "featured": true
+    },
+    {
+    "title": "Andaman Island Hopping",
+    "city": "Port Blair",
+    "address": "Port Blair, Andaman and Nicobar Islands",
+    "distance": 0,
+    "price": 15000,
+    "maxGroupSize": 6,
+    "desc": "Explore the stunning islands of Andaman and Nicobar with this island-hopping tour. Enjoy white sandy beaches, crystal-clear waters, and vibrant marine life.",
+    "reviews": [],
+    
+    "photo": "/tour-images/tour-img13.jpg",
+    "featured": true
+    }
 ]

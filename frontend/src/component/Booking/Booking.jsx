@@ -1,18 +1,25 @@
 
-import React, { useState } from 'react'
+import React, { useState, useContext } from 'react'
 import './booking.css'
 import { Form, FormGroup, ListGroup, ListGroupItem, Button } from 'reactstrap'
 
 import { useNavigate } from 'react-router-dom'
+import { AuthContext } from '../../context/AuthContext'
+import { BASE_URL } from '../../units/config'
 
+import PaymentMethod from '../UI/PaymentMethod'
 
 const Booking = ({ tour, avgRating }) => {
-    const { price, reviews } = tour;
+    const { price, reviews, title } = tour;
     const navigate = useNavigate()
 
-    const [credentials, setCredentials] = useState({
-        userId: '01',      //later it will be dynamic
-        userEmail: 'example@gmail.com',
+    const {user} = useContext(AuthContext)
+    
+
+    const [booking, setBooking] = useState({
+        userId: user && user._id,
+        userEmail: user && user.email,
+        tourName: title,
         fullName: '',
         phone: '',
         guestSize: '1',
@@ -20,37 +27,62 @@ const Booking = ({ tour, avgRating }) => {
     })
 
     const handlechange = e => {
-        setCredentials(prev => ({ ...prev, [e.target.id]: e.target.value }))
+        setBooking(prev => ({ ...prev, [e.target.id]: e.target.value }))
     };
 
-    const servicefee = 50
-    const totolAmount = Number(price) * Number(credentials.guestSize) + Number(servicefee)
+    const servicefee = 50;
+    const totolAmount = Number(price) * Number(booking.guestSize) + Number(servicefee)
 
     // send date to the server
-    const handleClick = e => {
+    const handleClick = async e => {
         e.preventDefault()
 
-       navigate("/thank-you")
+        console.log(booking);
 
-    }
+        try {
+            if (!user || user===undefined || user===null){
+                return alert('please sign in')
+            }
+            const res = await fetch(`${BASE_URL}/booking`,{
+                method:'post',
+                headers: {
+                    'content-type':'application/json'
+                },
+                body: JSON.stringify(booking),
+              });
+
+            const result = await res.json()
+            if(!res.ok) {
+              return alert(result.message);
+              
+            }
+            navigate("/thank-you");
+
+           
+          } catch (err){
+            alert(err.message);
+          }
+          };
+        
+    
 
     return (
         <div className="booking">
-            <div className="booking__top d-flex align-items-center justify-content-between">
+            <div className="booking_top d-flex align-items-center justify-content-between">
                 <h3>
                     ₹{price} <span>/per persone</span>
                 </h3>
-                <span className="tour__rating d-flex align-items-center">
-                    <i class="ri-star-s-fill"></i>
+                <span className="tour_rating d-flex align-items-center">
+                    <i className="ri-star-s-fill"></i>
                     {avgRating === 0 ? null : avgRating} ({reviews?.length})
                 </span>
             </div>
 
             {/*   booking form*     */}
 
-            <div className="booking__form">
+            <div className="booking_form">
                 <h5>Information</h5>
-                <Form className='booking__info-form' onSubmit={handleClick}>
+                <Form className='booking_info-form' onSubmit={handleClick}>
                     <FormGroup>
                         <input
                             type='text'
@@ -95,7 +127,7 @@ const Booking = ({ tour, avgRating }) => {
 
 
             {/*   booking bottom   */}
-            <div className="booking__bottom">
+            <div className="booking_bottom">
                 <ListGroup>
                     <ListGroupItem className='border-0 px-0 '>
                         <h5 className='d-flex align-item-center gap-1'>
@@ -110,10 +142,14 @@ const Booking = ({ tour, avgRating }) => {
                     <ListGroupItem className='border-0 px-0 total'>
                         <h5>Total</h5>
                         <span>₹{totolAmount}</span>
+                        
                     </ListGroupItem>
+                  
                 </ListGroup>
+              
                 <Button className='btn primary__btn w-100 mt-4' onClick={handleClick}>Book Now</Button>
             </div>
+            
 
         </div>
 

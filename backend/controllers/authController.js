@@ -11,9 +11,9 @@ export const register = async (req, res)=> {
         const salt = bcrypt.genSaltSync(10);
         const hash = bcrypt.hashSync(req.body.password, salt);
 
-        const newUser = new User({
+        const newUser =  new User({
             username: req.body.username,
-            email:req.body.email,
+            email: req.body.email,
             password: hash,
             photo:req.body.photo
         })
@@ -64,8 +64,7 @@ export const login = async (req, res)=> {
 
 
     // set token in the  browser cookies and send the response to the client
-      res
-      .cookie ('accessToken', token, {
+      res.cookie ('accessToken', token, {
         httpOnly: true,
         expires: token.expiresIn,
       })

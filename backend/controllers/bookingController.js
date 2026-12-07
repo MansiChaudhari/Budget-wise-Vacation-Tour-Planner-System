@@ -39,7 +39,7 @@ export const getBooking = async(req, res)=>{
 
     }catch (err) {
 
-        res.status(400)
+        res.status(404)
         .json({
             success: true,
             message:"not found",
